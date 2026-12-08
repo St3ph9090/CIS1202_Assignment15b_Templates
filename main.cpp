@@ -20,6 +20,15 @@ int half(int value) {
 
 int main() { 
 
+    // Tests the half function using different data types.
+    double doubleValue = 7.0;
+    float floatValue = 5.0f;
+    int intValue = 3; 
+
+    cout << "Double: " << half(doubleValue) << endl;
+    cout << "Float: " << half(floatValue) << endl;
+    cout << "Integer: " << half(intValue) << endl;
+
 
     return 0;
 }
